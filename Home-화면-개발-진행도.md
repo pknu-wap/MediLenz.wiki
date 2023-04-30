@@ -1,13 +1,7 @@
-### 아래와 같이 구성하였습니다.
-
-**개발**
-![image](https://user-images.githubusercontent.com/48265129/235349812-aa8757b3-ee8c-4755-a123-8c63a1947503.png)
-
-**구본**
-![](https://user-images.githubusercontent.com/48265129/235349859-ddc0a1a9-a419-4313-8b04-7a0d6e492c5c.png)
 구상 | 개발
 :---: | :---:
-![](https://user-images.githubusercontent.com/48265129/235349859-ddc0a1a9-a419-4313-8b04-7a0d6e492c5c.png) | ![](https://user-images.githubusercontent.com/48265129/235349812-aa8757b3-ee8c-4755-a123-8c63a1947503.png)
+<img src="https://user-images.githubusercontent.com/48265129/235349859-ddc0a1a9-a419-4313-8b04-7a0d6e492c5c.png" width="auto" height="500px"/> | <img src="https://user-images.githubusercontent.com/48265129/235349812-aa8757b3-ee8c-4755-a123-8c63a1947503.png" width="auto" height="500px"/>
+
 
 * 홈 화면 구조
   * 검색 바
@@ -35,7 +29,7 @@
 * 만든 공통 뷰
   * ButtonChip
   * HeaderForElementsView
-     * ![](https://user-images.githubusercontent.com/48265129/235350242-c3f957a6-ccd5-457b-a105-28681f2886ab.png)
+     * <img src="https://user-images.githubusercontent.com/48265129/235350242-c3f957a6-ccd5-457b-a105-28681f2886ab.png"/>
   * MediSearchbar
   * SimpleListView
-     * ![](https://user-images.githubusercontent.com/48265129/235350548-a5dda294-2594-4234-884c-2c1161cf08de.png)
+     * <img src="https://user-images.githubusercontent.com/48265129/235350548-a5dda294-2594-4234-884c-2c1161cf08de.png"/>
